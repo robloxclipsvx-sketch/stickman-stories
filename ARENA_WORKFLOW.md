@@ -135,7 +135,7 @@ jobs:
         working-directory: ${{ github.event.inputs.project_dir || 'projects/<slug>' }}
         run: |
           npm run validate || true
-          COMP_ID=$(node -e "const fs=require('fs'); const s=fs.readFileSync('src/Root.tsx','utf8'); const m=s.match(/id=["']([^"']+)["']/); console.log(m ? m[1] : 'MainShort');")
+          COMP_ID=$(node -e "const fs=require('fs'); const s=fs.readFileSync('src/Root.tsx','utf8'); const m=s.match(/id=[\"']([^\"']+)[\"']/); console.log(m ? m[1] : 'MainShort');")
           npx remotion render src/index.ts "$COMP_ID" out/video.mp4 --gl=angle --concurrency=2
 
       - name: Publish Direct MP4 Link to Repo (If Under 95MB)
