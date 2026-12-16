@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Node and Remotion build output
+node_modules/
+**/node_modules/
+**/out/
+**/.remotion/
+
+# CI-generated voice and temporary/mixed audio (regenerated on the runner)
+projects/*/public/narration.mp3
+projects/*/public/narration-source.mp3
+projects/*/public/film-audio.mp3
+projects/*/public/music.wav
+projects/*/public/sfx.wav
+projects/*/.venv-tts/
