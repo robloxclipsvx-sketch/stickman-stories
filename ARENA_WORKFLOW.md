@@ -137,7 +137,13 @@ jobs:
           npm run validate || true
           COMP_ID=$(node -e "const fs=require('fs'); const s=fs.readFileSync('src/Root.tsx','utf8'); const m=s.match(/id=[\"']([^\"']+)[\"']/); console.log(m ? m[1] : 'MainShort');")
           set -o pipefail
-          if ! npx remotion render src/index.ts "$COMP_ID" out/video.mp4 --gl=angle --concurrency=2 2>&1 | tee render.log; then
+          if ! npx remotion render src/index.ts "$COMP_ID" out/video.mp4 --gl=swangle --concurrency=2 2>&1 | tee render.log; then
+            {
+              echo "### Render failure - last 120 log lines"
+              echo '~~~'
+              tail -n 120 render.log
+              echo '~~~'
+            } >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
             echo "Render failed; last log lines follow as annotations:"
             tail -n 6 render.log | sed 's/^/::error:: /'
             exit 1
