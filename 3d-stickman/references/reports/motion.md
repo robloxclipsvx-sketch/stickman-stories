@@ -39,7 +39,7 @@ per-frame similarity fit and the same statistics as the reference; `ourwalk.py` 
   - Shot boundaries with no on-screen cut (shots 3-8 and 10 start from the previous framing) are kept as moves.
   - Real cuts (flash, crossfades) are masked like the reference cuts.
 - **Characters**
-  - Contact sheets of 2-4 s at 30 fps.
+  - Contact sheets of 2-4 s at 30 fps. 
   - NCC template tracking (`track.py`), compensated for camera motion with background patches (`idle.py`, `walkstat.py`).
   - Frame-diff hold detection (`uniq.py`).
   - Eye-strip dark-pixel counts (`blink.py`).

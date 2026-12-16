@@ -31,7 +31,7 @@ MUSIC_TARGET = {"hook": -9.5, "town": -10.5, "march": -10.0, "bounce": -10.0, "w
 DIPS = [(3.65, 4.30, -3.0),     # hook fill under "...walking across it."
         (26.95, 27.36, -2.0),   # whistling column under "...every step."
         (32.20, 32.77, -4.0),   # tension crescendo under "...breaks step." -> blooms into the dead stop before "Then,"
-        (61.25, 61.98, -3.0)]   # rule roll under "...in step."
+        (61.25, 61.98, -3.0)]   # rule roll under "...in step." 
 
 # report sections = shots
 _s = lambda i: T.shot_t(i)

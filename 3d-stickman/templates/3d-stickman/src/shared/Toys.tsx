@@ -173,7 +173,7 @@ export const Cat: React.FC<{x: number; y: number; h: number; facing?: 1 | -1; t?
 			<Inked d="M-48,-4 C-56,-60 -36,-110 0,-112 C36,-110 54,-60 46,-4 C30,4 -32,4 -48,-4 Z" fill={`url(#${id}b)`} />
 			<g transform="translate(4,-140)">
 				<Inked d="M-44,-20 L-40,-62 L-14,-40 C-6,-42 6,-42 14,-40 L40,-62 L44,-20 C48,12 26,30 0,30 C-26,30 -48,12 -44,-20 Z" fill={`url(#${id}b)`} />
-
+				
 				{eyes === 'lidded' ? (
 					<g>
 						<path d="M-26,-8 h18 M8,-8 h18" stroke={INK} strokeWidth={3} strokeLinecap="round" />
