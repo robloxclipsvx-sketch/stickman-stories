@@ -1,0 +1,52 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+
+export function validateProject(root = process.cwd()) {
+  const errors = [];
+  const read = (name) => JSON.parse(fs.readFileSync(path.join(root, name), 'utf8'));
+  const scene = read('SCENE.json');
+  const timeline = read('TIMELINE.json');
+  const alignment = read('ALIGNMENT.json');
+  const plan = read('SHOT_PLAN.json');
+  const need = (condition, message) => { if (!condition) errors.push(message); };
+  need(scene.width === 1080 && scene.height === 1920, 'Expected vertical 1080x1920 scene.');
+  need(scene.fps === 30 && timeline.fps === 30 && alignment.fps === 30, 'FPS must be 30 across scene/alignment/timeline.');
+  need(Number.isInteger(timeline.durationInFrames) && timeline.durationInFrames > 0, 'Timeline duration must be positive integer frames.');
+  need(alignment.verified === false && /estimated/i.test(alignment.method), 'Estimated line timing must remain explicitly unverified.');
+  need(Array.isArray(alignment.phrases) && alignment.phrases.length > 0, 'Alignment needs line-level phrases.');
+  const duration = Number(alignment.duration);
+  need(Number.isFinite(duration) && duration > 0, 'Alignment duration must be a positive measured/estimated duration.');
+  need(Math.abs(timeline.durationInFrames - Math.ceil(duration * 30)) <= 1, 'Timeline frame count must match audio duration at 30 fps.');
+  let end = 0;
+  for (const [i, shot] of (timeline.shots ?? []).entries()) {
+    need(shot.a === end && Number.isInteger(shot.b) && shot.b > shot.a, `Timeline gap/overlap at ${shot.id ?? i}.`);
+    need(typeof shot.narrationCue === 'string' && shot.narrationCue.length > 0, `Missing narration cue at ${shot.id ?? i}.`);
+    need(typeof shot.visual === 'string' && shot.visual.length > 0, `Missing visual plan at ${shot.id ?? i}.`);
+    end = shot.b;
+  }
+  need(end === timeline.durationInFrames, 'Shots must cover the full timeline with no gaps.');
+  let phraseEnd = 0;
+  for (const phrase of alignment.phrases ?? []) {
+    need(Number.isFinite(phrase.s) && Number.isFinite(phrase.e) && phrase.s >= phraseEnd - 0.01 && phrase.e > phrase.s && phrase.e <= duration + 0.05, 'Invalid/non-monotonic alignment phrase.');
+    phraseEnd = phrase.e;
+  }
+  const planShots = plan.shots ?? [];
+  need(planShots.length > 0, 'SHOT_PLAN.json needs shots.');
+  need(planShots.length === (timeline.shots ?? []).length, 'Shot plan and compiled timeline shot counts differ.');
+  const files = [
+    ...(scene.assets?.backgrounds ?? []), ...(scene.assets?.models ?? []),
+    'narration.txt', 'SCRIPT.md', 'STYLE.md', 'CAST_SHEET.md',
+  ];
+  for (const file of files) need(fs.existsSync(path.join(root, file)), `Missing project asset/file: ${file}`);
+  for (const src of ['src/Root.tsx', 'src/index.ts', 'src/scenes/GreatEmuWar.tsx', 'src/shared/Person.tsx', 'src/shared/Critters.tsx', 'scripts/prepare_render.py']) {
+    need(fs.existsSync(path.join(root, src)), `Missing implementation file: ${src}`);
+  }
+  return errors;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
+  const errors = validateProject();
+  if (errors.length) { console.error(errors.map((e) => `ERROR: ${e}`).join('\n')); process.exit(1); }
+  console.log('Project validation passed: assets, 30fps frame coverage and estimated line alignment are consistent.');
+}

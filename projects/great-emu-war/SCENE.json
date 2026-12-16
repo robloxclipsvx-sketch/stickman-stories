@@ -1,0 +1,24 @@
+{
+  "title": "The Great Emu War",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "estimatedDurationSeconds": 58,
+  "narration": "film-audio.mp3",
+  "style": "Flat 2D bean-shaped stick figures with dark-plum ink, dot eyes, thin limbs, ink-dot hands, composited over saturated, hand-painted 3D toon outback scenery. Warm sunlight, cool violet-blue shade, soft atmospheric depth, grounded cast shadows.",
+  "characters": [
+    {"id":"soldier","role":"Australian artillery soldier","medium":"2D SVG stickman","costume":"muted khaki uniform, low-seated slouch hat, brown boots","expressionArc":["confident","surprised","confused","resigned"]},
+    {"id":"major","role":"field commander","medium":"2D SVG stickman","costume":"olive officer uniform and low-seated cap","expressionArc":["focused","deadpan","weary"]},
+    {"id":"emu","role":"emu flock","medium":"2D simplified stick-limbed creature","design":"rounded dark-brown body, long neck and legs, tiny deadpan eyes; no feather detail","expressionArc":["alert","unbothered","running"]}
+  ],
+  "environments": [
+    {"id":"campion-wheatbelt","description":"1932 Western Australian wheat farm: ochre earth, wheat, timber-and-wire fence, water trough, distant farmhouse, windmill and gum trees. Use the included emu panorama for distant outback sky and ridge."}
+  ],
+  "assets": {
+    "backgrounds":["public/bg/emu.jpg"],
+    "models":["public/models/farmhouse_au.glb","public/models/truck.glb","public/models/haybale.glb","public/models/gumtree.glb","public/models/windmill.glb"],
+    "procedural":["wheat field instancing","Lewis gun props","fence and trough","dust and impact sprites"]
+  },
+  "audio": {"voice":"ar-MA-JamalNeural","rate":"+12%","generation":"GitHub Actions via edge-tts; final length measured with ffprobe","music":"none in this zero-cost first pass","sfx":"subtle procedural visual dust/impact accents only"},
+  "qa": {"timelineAuthority":"TIMELINE.json","alignment":"estimated line-level, unverified; regenerated from actual CI narration duration","mustInspect":"opening, all shot changes, key running action, ending and narration tail"}
+}

@@ -1,0 +1,272 @@
+{
+  "revision": 1,
+  "fps": 30,
+  "durationInFrames": 1740,
+  "estimatedAudioDurationSeconds": 58.0,
+  "timingStatus": "Provisional estimated line-level; CI regenerates against actual Edge TTS audio.",
+  "shots": [
+    {
+      "id": "S01",
+      "a": 0,
+      "b": 87,
+      "beat": "hook",
+      "narrationCue": "فـ1932، أستراليا صيفطات الجيش باش يوقف طيور الإيمو… ولكن جوج رشّاشات ما قدروش يربحو عليها.",
+      "visual": "Paradox hook: an emu faces a startled soldier; establish the odd matchup.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S02",
+      "a": 87,
+      "b": 174,
+      "beat": "hook",
+      "narrationCue": "فـ1932، أستراليا صيفطات الجيش باش يوقف طيور الإيمو… ولكن جوج رشّاشات ما قدروش يربحو عليها.",
+      "visual": "Paradox hook: an emu faces a startled soldier; establish the odd matchup.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S03",
+      "a": 174,
+      "b": 261,
+      "beat": "setup",
+      "narrationCue": "فغرب أستراليا، أسراب كبيرة ديال الإيمو ولات كتدخل لحقول القمح، وكتخرب المحصول وكتخلّي ثقوب فالسياج.",
+      "visual": "Outback wheat field; emus move into the crop and a damaged fence is visible.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S04",
+      "a": 261,
+      "b": 348,
+      "beat": "setup",
+      "narrationCue": "الفلاحين طلبو العون، والجيش صيفط ثلاثة ديال العساكر ومعاهم جوج رشّاشات من نوع لويس وذخيرة كثيرة.",
+      "visual": "Three soldiers unload two Lewis guns and ammunition from a truck.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S05",
+      "a": 348,
+      "b": 435,
+      "beat": "setup",
+      "narrationCue": "الفلاحين طلبو العون، والجيش صيفط ثلاثة ديال العساكر ومعاهم جوج رشّاشات من نوع لويس وذخيرة كثيرة.",
+      "visual": "Three soldiers unload two Lewis guns and ammunition from a truck.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S06",
+      "a": 435,
+      "b": 522,
+      "beat": "escalation",
+      "narrationCue": "فالأول، بان الأمر ساهل: شافو مجموعة ديال الطيور وبداو كيقربو منها.",
+      "visual": "A soldier sights a flock across the field; slow push-in.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S07",
+      "a": 522,
+      "b": 609,
+      "beat": "escalation",
+      "narrationCue": "فالأول، بان الأمر ساهل: شافو مجموعة ديال الطيور وبداو كيقربو منها.",
+      "visual": "A soldier sights a flock across the field; slow push-in.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S08",
+      "a": 609,
+      "b": 696,
+      "beat": "escalation",
+      "narrationCue": "ولكن ملي بدا إطلاق النار، الإيمو تفرّقو لمجموعات صغار وجرّاو فكل جهة، وما بقاوش هدف مجموع.",
+      "visual": "The emus split into small groups and run in different directions.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S09",
+      "a": 696,
+      "b": 783,
+      "beat": "escalation",
+      "narrationCue": "جرّبو حتى ينصبو كمين حدّ الماء. تجمعو طيور كثيرة، ولكن واحد الرشّاش تعطل من بعد طلقات قليلة، والباقي هرب.",
+      "visual": "Ambush beside a water trough; a gun jams and the birds scatter.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S10",
+      "a": 783,
+      "b": 870,
+      "beat": "escalation",
+      "narrationCue": "جرّبو حتى ينصبو كمين حدّ الماء. تجمعو طيور كثيرة، ولكن واحد الرشّاش تعطل من بعد طلقات قليلة، والباقي هرب.",
+      "visual": "Ambush beside a water trough; a gun jams and the birds scatter.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S11",
+      "a": 870,
+      "b": 957,
+      "beat": "escalation",
+      "narrationCue": "جرّبو حتى ينصبو كمين حدّ الماء. تجمعو طيور كثيرة، ولكن واحد الرشّاش تعطل من بعد طلقات قليلة، والباقي هرب.",
+      "visual": "Ambush beside a water trough; a gun jams and the birds scatter.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S12",
+      "a": 957,
+      "b": 1044,
+      "beat": "escalation",
+      "narrationCue": "ومن بعد جرّبو يحطّو الرشّاش فوق طوموبيل باش يلحقوهم، ولكن الطريق كانت وعرة والطوموبيل ما قدرتش تواكبهم.",
+      "visual": "A truck-mounted gun bumps along a rough track while emus outrun it.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S13",
+      "a": 1044,
+      "b": 1131,
+      "beat": "mystery",
+      "narrationCue": "كيفاش طيور ما كتطيرش قدرت تحيّر فرقة عسكرية عندها رشّاشات؟",
+      "visual": "Question beat: soldiers look from their equipment to the elusive flock.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S14",
+      "a": 1131,
+      "b": 1218,
+      "beat": "mystery",
+      "narrationCue": "كيفاش طيور ما كتطيرش قدرت تحيّر فرقة عسكرية عندها رشّاشات؟",
+      "visual": "Question beat: soldiers look from their equipment to the elusive flock.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S15",
+      "a": 1218,
+      "b": 1305,
+      "beat": "explanation",
+      "narrationCue": "شوف سيدي، ملي كتواجه سرب كيتفرّق بسرعة، الرشّاش ما كيبقاش عندو هدف واضح.",
+      "visual": "Cooler explanatory light; show the scattered flock from a high, wide angle.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S16",
+      "a": 1305,
+      "b": 1392,
+      "beat": "explanation",
+      "narrationCue": "بحال إلا بغيتي تجمع الريح بيديك: كلما قربتي، كتفلت من جهة أخرى.",
+      "visual": "A gust-like sweep of dust separates the birds; the gun has no clear target.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S17",
+      "a": 1392,
+      "b": 1479,
+      "beat": "twist",
+      "narrationCue": "العملية توقّفات ورجعات مرة أخرى، ومن بعد تسالات.",
+      "visual": "The first withdrawal, then a visual return to the field.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S18",
+      "a": 1479,
+      "b": 1566,
+      "beat": "twist",
+      "narrationCue": "القائد قال فالتقرير ديالو إنهم قتلو 986 إيمو، ولكن الرقم بقى محلّ نقاش.",
+      "visual": "A report sheet shows the claimed count as a simple prop, not a title card.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S19",
+      "a": 1566,
+      "b": 1653,
+      "beat": "twist",
+      "narrationCue": "القائد قال فالتقرير ديالو إنهم قتلو 986 إيمو، ولكن الرقم بقى محلّ نقاش.",
+      "visual": "A report sheet shows the claimed count as a simple prop, not a title card.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S20",
+      "a": 1653,
+      "b": 1740,
+      "beat": "twist",
+      "narrationCue": "وفالنهاية، الحلّ اللي بقا هو تقوية السياج… ماشي زيادة الرشّاشات.",
+      "visual": "Final pullback to the fence line; ironic focus on the practical barrier.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    }
+  ],
+  "events": [],
+  "xfade": [],
+  "planned": []
+}

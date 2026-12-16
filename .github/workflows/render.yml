@@ -1,0 +1,71 @@
+name: Cloud Video Render
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'projects/**'
+      - '.github/workflows/render.yml'
+  workflow_dispatch:
+    inputs:
+      project_dir:
+        description: 'Project folder path (e.g., projects/my-short)'
+        required: true
+        default: 'projects/great-emu-war'
+
+jobs:
+  render-mp4:
+    runs-on: ubuntu-latest
+    env:
+      PROJECT_DIR: ${{ github.event.inputs.project_dir || 'projects/great-emu-war' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Linux Chrome & FFmpeg dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2
+
+      - name: Install project dependencies
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: npm install
+
+      - name: Setup Python for free Edge TTS
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install free Edge TTS
+        run: python -m pip install --disable-pip-version-check edge-tts
+
+      - name: Generate Darija voice, trim silence, compile timing and mix audio
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: python scripts/prepare_render.py
+
+      - name: Validate generated audio timing and project code
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: |
+          npm run validate
+          npm run check
+          npx tsc --noEmit
+          python scripts/short_qa.py
+
+      - name: Render Remotion video to MP4
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: |
+          mkdir -p out
+          COMP_ID=$(node -e "const fs=require('fs'); const s=fs.readFileSync('src/Root.tsx','utf8'); const m=s.match(/id=[\"']([^\"']+)[\"']/); console.log(m ? m[1] : 'MainShort');")
+          npx remotion render src/index.ts "$COMP_ID" out/final-short.mp4 --gl=angle
+
+      - name: Upload finished MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-short-mp4
+          path: ${{ env.PROJECT_DIR }}/out/final-short.mp4
+          retention-days: 14
