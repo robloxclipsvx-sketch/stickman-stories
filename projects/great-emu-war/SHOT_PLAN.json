@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 3,
   "fps": 30,
   "estimatedDurationSeconds": 58.0,
   "shots": [
@@ -13,15 +13,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S02",
@@ -33,15 +25,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S03",
@@ -53,15 +37,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S04",
@@ -73,15 +49,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S05",
@@ -93,15 +61,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S06",
@@ -113,15 +73,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S07",
@@ -133,15 +85,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S08",
@@ -153,15 +97,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S09",
@@ -173,15 +109,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S10",
@@ -193,15 +121,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S11",
@@ -213,15 +133,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S12",
@@ -233,15 +145,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S13",
@@ -253,15 +157,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S14",
@@ -273,15 +169,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S15",
@@ -293,15 +181,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S16",
@@ -313,15 +193,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S17",
@@ -333,15 +205,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S18",
@@ -353,15 +217,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S19",
@@ -373,15 +229,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     },
     {
       "id": "S20",
@@ -393,15 +241,7 @@
       "camera": {
         "move": "smooth eased reframe",
         "cutEverySecondsTarget": "2-4"
-      },
-      "references": [
-        "emu panorama",
-        "farmhouse_au.glb",
-        "truck.glb",
-        "windmill.glb",
-        "haybale.glb",
-        "gumtree.glb"
-      ]
+      }
     }
   ]
 }

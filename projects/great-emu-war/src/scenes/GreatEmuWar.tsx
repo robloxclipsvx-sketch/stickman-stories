@@ -84,7 +84,7 @@ const Bush: React.FC<{f: number}> = ({f}) => {
 			<directionalLight position={[-10, 14, 6]} intensity={3.4} color="#ffe2b0" castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-16} shadow-camera-right={16} shadow-camera-top={16} shadow-camera-bottom={-16} shadow-bias={-0.0006} />
 			<hemisphereLight args={['#bcd8ff', '#8a6aa8', 0.55]} />
 			<fog attach="fog" args={['#d3826a', 40, 240]} />
-			<Backdrop file="bg/emu.jpg" radius={380} horizon={0} hFrac={0.43} />
+			<Backdrop file="bg/outback-panorama.jpg" radius={380} horizon={0} hFrac={0.43} />
 			<mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
 				<planeGeometry args={[500, 500]} />
 				<meshStandardMaterial map={tex.dirt} roughness={1} />

@@ -3,12 +3,12 @@
   "fps": 30,
   "voice": "ar-MA-JamalNeural",
   "rate": "+12%",
-  "method": "Estimated line-level alignment proportional to whitespace word counts; provisional pending actual generated audio.",
+  "method": "Estimated line-level alignment proportional to whitespace word counts; no ASR/word alignment.",
   "verified": false,
   "phrases": [
     {
       "text": "فـ1932، أستراليا صيفطات الجيش باش يوقف طيور الإيمو… ولكن جوج رشّاشات ما قدروش يربحو عليها.",
-      "s": 0,
+      "s": 0.0,
       "e": 4.971,
       "beat": "hook",
       "timing": "estimated line-level"
