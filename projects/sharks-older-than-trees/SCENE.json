@@ -1,0 +1,51 @@
+{
+  "title": "Sharks Are Older Than Trees",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "mode": "tt",
+  "estimatedDurationSeconds": 68,
+  "narration": "film-audio.mp3",
+  "script": "script_darija.txt",
+  "style": "Flat 2D bean-shaped stick figures with dark-plum ink, dot eyes, thin limbs, ink-dot hands, composited over saturated hand-painted 3D toon worlds. Warm key light with violet-blue shade, near-black ink on near geometry, painted far backdrops, DOF on close shots, flat 2D effect sprites.",
+  "characters": [
+    {
+      "id": "explorer",
+      "role": "presenter kid on the shore",
+      "medium": "2D SVG stickman",
+      "costume": "teal shirt, navy trousers, dark shoes, low bun hair",
+      "expressionArc": ["curious", "puzzled", "explaining", "deadpan shrug"]
+    },
+    {
+      "id": "shark",
+      "role": "the ancient shark",
+      "medium": "2D SVG simplified creature",
+      "design": "simple rounded grey-blue body, cream belly, chunky tail, deadpan dot eye, three gill dashes, plum ink; no feather or scale detail",
+      "expressionArc": ["calm", "unbothered", "calm"]
+    }
+  ],
+  "environments": [
+    {"id": "primordial-ocean", "description": "450-million-year-old sea: teal water to the horizon, hazy volcanic islands, barren rock islets, nothing green."},
+    {"id": "barren-shore", "description": "Hot prehistoric rocky coast: cracked ochre slabs, pale sand, a tide pool in the rock, zero plants."},
+    {"id": "deep-sea", "description": "Underwater: dark teal-blue field, rock floor, dim surface light from above, small fish silhouettes."},
+    {"id": "garden-pool", "description": "Analogy set: backyard swimming pool, lawn, bench and parasol - water first, garden after."},
+    {"id": "ancient-forest", "description": "Golden-hour wall of rounded toon conifers and gum trees with a sea strip in the foreground."}
+  ],
+  "assets": {
+    "backgrounds": ["public/bg/primordial-sea.jpg", "public/bg/barren-coast.jpg", "public/bg/ancient-forest.jpg"],
+    "models": ["public/models/pine.glb", "public/models/gumtree.glb", "public/models/bench.glb", "public/models/umbrella.glb"],
+    "procedural": ["animated water plane", "rock islets and slabs", "growing sapling", "tide pool", "soil-layer cutaway", "pool box", "meteors", "shark and fish SVG rigs"]
+  },
+  "audio": {
+    "voice": "ar-MA-JamalNeural",
+    "rate": "+12%",
+    "generation": "GitHub Actions via edge-tts; final length measured with ffprobe/ffmpeg by scripts/sync_audio.py",
+    "music": "deterministic stdlib oceanic bed (audio/music.py)",
+    "sfx": "sea ambience and quiet ping cues (audio/sfx_gen.py), mixed by audio/mix.py to public/film-audio.mp3"
+  },
+  "qa": {
+    "timelineAuthority": "TIMELINE.json",
+    "alignment": "estimated line-level, unverified; regenerated from actual CI narration duration",
+    "mustInspect": "opening fin, sapling growth, extinction beat, mystery question, pool analogy, final landlord framing and narration tail"
+  }
+}

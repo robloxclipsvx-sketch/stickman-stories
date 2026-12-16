@@ -1,0 +1,311 @@
+{
+  "revision": 1,
+  "fps": 30,
+  "durationInFrames": 2040,
+  "estimatedAudioDurationSeconds": 68.0,
+  "timingStatus": "Estimated line-level; frame count derived from narration duration.",
+  "shots": [
+    {
+      "id": "S01",
+      "a": 0,
+      "b": 89,
+      "beat": "hook",
+      "narrationCue": "القروش سبقات الشجر بمية عام كاملة، والجملة هادي ماشي خرافة، وحتى ماشي حكاية من الخيال.",
+      "visual": "Paradox hook: a shark fin slices a prehistoric sea while barren rock islets sit behind - nothing green anywhere.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S02",
+      "a": 89,
+      "b": 177,
+      "beat": "hook",
+      "narrationCue": "القروش سبقات الشجر بمية عام كاملة، والجملة هادي ماشي خرافة، وحتى ماشي حكاية من الخيال.",
+      "visual": "Paradox hook: a shark fin slices a prehistoric sea while barren rock islets sit behind - nothing green anywhere.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S03",
+      "a": 177,
+      "b": 266,
+      "beat": "setup",
+      "narrationCue": "قبل أربعمائة وخمسين مليون عام، ملي الأرض كانت غابة ديال الصخور، القروش كانت كتعوم فالمحيطات وكتملك البحار.",
+      "visual": "Primordial ocean wide shot: sharks patrol teal water under a hazy volcanic sky.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S04",
+      "a": 266,
+      "b": 355,
+      "beat": "setup",
+      "narrationCue": "قبل أربعمائة وخمسين مليون عام، ملي الأرض كانت غابة ديال الصخور، القروش كانت كتعوم فالمحيطات وكتملك البحار.",
+      "visual": "Primordial ocean wide shot: sharks patrol teal water under a hazy volcanic sky.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S05",
+      "a": 355,
+      "b": 443,
+      "beat": "setup",
+      "narrationCue": "وفوق فالبر لا شجرة لا عشب لا ظل، غير صخور حارقة ورمل، والشمس كتحرق كلشي.",
+      "visual": "Barren rock shore: hot stone, sand and heat shimmer; no plants anywhere, the sun beats down.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S06",
+      "a": 443,
+      "b": 532,
+      "beat": "escalation",
+      "narrationCue": "أول شجرة باتت غير ثلاث مائة وخمسين مليون عام، يعني ملي القروش ولات عجوز، الشجر بدا غير دابا يبان.",
+      "visual": "First sapling sprouts from a crack in the rock while a grey ancient shark glides past in the tide.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S07",
+      "a": 532,
+      "b": 621,
+      "beat": "escalation",
+      "narrationCue": "أول شجرة باتت غير ثلاث مائة وخمسين مليون عام، يعني ملي القروش ولات عجوز، الشجر بدا غير دابا يبان.",
+      "visual": "First sapling sprouts from a crack in the rock while a grey ancient shark glides past in the tide.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S08",
+      "a": 621,
+      "b": 710,
+      "beat": "escalation",
+      "narrationCue": "يعني الغابات كاملة اللي كتشوف دابا، عمرها أقل من عمر هاد القروش بوحدها، وهادي ماشي مبالغة.",
+      "visual": "Timeline gag: the tiny young tree stands beside the old shark; the presenter compares their heights.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S09",
+      "a": 710,
+      "b": 798,
+      "beat": "escalation",
+      "narrationCue": "يعني الغابات كاملة اللي كتشوف دابا، عمرها أقل من عمر هاد القروش بوحدها، وهادي ماشي مبالغة.",
+      "visual": "Timeline gag: the tiny young tree stands beside the old shark; the presenter compares their heights.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S10",
+      "a": 798,
+      "b": 887,
+      "beat": "escalation",
+      "narrationCue": "وحيوانات كتعيش مليون عام وكتموت، ولكن القروش عاشت خمس كوارث كبرى، وبقات كتعوم حتى اليوم بلا ما تنسحب.",
+      "visual": "Five extinction meteors streak and splash; the shark swims on unbothered through darkening water.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S11",
+      "a": 887,
+      "b": 976,
+      "beat": "escalation",
+      "narrationCue": "وحيوانات كتعيش مليون عام وكتموت، ولكن القروش عاشت خمس كوارث كبرى، وبقات كتعوم حتى اليوم بلا ما تنسحب.",
+      "visual": "Five extinction meteors streak and splash; the shark swims on unbothered through darkening water.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S12",
+      "a": 976,
+      "b": 1064,
+      "beat": "mystery",
+      "narrationCue": "كيفاش حيوان واحد قدر يسبق الغابة كاملة؟ أشنو وقع قبل ما تبان أول شجرة فالدنيا؟",
+      "visual": "Mystery beat: presenter on the shore with a big question mark, looking from the sea to the empty land.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S13",
+      "a": 1064,
+      "b": 1153,
+      "beat": "mystery",
+      "narrationCue": "كيفاش حيوان واحد قدر يسبق الغابة كاملة؟ أشنو وقع قبل ما تبان أول شجرة فالدنيا؟",
+      "visual": "Mystery beat: presenter on the shore with a big question mark, looking from the sea to the empty land.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S14",
+      "a": 1153,
+      "b": 1242,
+      "beat": "explanation",
+      "narrationCue": "شوف سيدي، الحياة بادات فالبحر قبل ما تخرج للبر، والقروش عاشت من نهارها وما تحركتش.",
+      "visual": "Explanation beat, cooler light: dive below the surface, life teeming in the sea before the land.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S15",
+      "a": 1242,
+      "b": 1330,
+      "beat": "explanation",
+      "narrationCue": "ملي الأرض كانت غير صخور، الشجرة محتاجة تربة عميقة وضوء باش تكبر، والتربة تشكلات هي الأخرى من بعد.",
+      "visual": "Bare rock cross-section: no soil yet, the seed lands and nothing grows; soil layers build later.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S16",
+      "a": 1330,
+      "b": 1419,
+      "beat": "explanation",
+      "narrationCue": "ملي الأرض كانت غير صخور، الشجرة محتاجة تربة عميقة وضوء باش تكبر، والتربة تشكلات هي الأخرى من بعد.",
+      "visual": "Bare rock cross-section: no soil yet, the seed lands and nothing grows; soil layers build later.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S17",
+      "a": 1419,
+      "b": 1508,
+      "beat": "explanation",
+      "narrationCue": "بحال بركة الما اللي كتسبق الحديقة: الما عاش هنا قبل ما نزرعو ولا عشبة، وحتى قبل ما نجيبو الشجرة.",
+      "visual": "Analogy: a backyard pool before the garden - water first, then grass, then a sapling.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S18",
+      "a": 1508,
+      "b": 1597,
+      "beat": "explanation",
+      "narrationCue": "بحال بركة الما اللي كتسبق الحديقة: الما عاش هنا قبل ما نزرعو ولا عشبة، وحتى قبل ما نجيبو الشجرة.",
+      "visual": "Analogy: a backyard pool before the garden - water first, then grass, then a sapling.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S19",
+      "a": 1597,
+      "b": 1685,
+      "beat": "explanation",
+      "narrationCue": "القروش ما محتاجاش لا شجرة لا ظل، غير الما العميق والموج، وكفى، المحيط هو دارها.",
+      "visual": "Deep blue: the shark glides alone, no shade needed, just open water.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S20",
+      "a": 1685,
+      "b": 1774,
+      "beat": "explanation",
+      "narrationCue": "القروش ما محتاجاش لا شجرة لا ظل، غير الما العميق والموج، وكفى، المحيط هو دارها.",
+      "visual": "Deep blue: the shark glides alone, no shade needed, just open water.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S21",
+      "a": 1774,
+      "b": 1863,
+      "beat": "twist",
+      "narrationCue": "وحتى الغابة القديمة اللي عمرها ملايين السنين، قدام هاد القروش راهي ضيفة جديدة فالحي.",
+      "visual": "Ancient forest wide in golden light; the forest looks old but small next to the shark.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S22",
+      "a": 1863,
+      "b": 1951,
+      "beat": "twist",
+      "narrationCue": "وحتى الغابة القديمة اللي عمرها ملايين السنين، قدام هاد القروش راهي ضيفة جديدة فالحي.",
+      "visual": "Ancient forest wide in golden light; the forest looks old but small next to the shark.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    },
+    {
+      "id": "S23",
+      "a": 1951,
+      "b": 2040,
+      "beat": "twist",
+      "narrationCue": "فالنهاية، القروش هي صاحبة الدار، والشجر تابعها من مية عام. شكون بدا الأول؟",
+      "visual": "Final ironic hold: shark as landlord in front, forest behind; the presenter shrugs.",
+      "timing": "estimated line-level",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2-4"
+      }
+    }
+  ],
+  "events": [],
+  "xfade": [],
+  "planned": []
+}
