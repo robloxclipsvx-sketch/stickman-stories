@@ -10,7 +10,7 @@ on:
       project_dir:
         description: 'Project folder path'
         required: true
-        default: 'projects/<slug>'
+        default: 'projects/sharks-older-than-trees'
 
 permissions:
   contents: write
@@ -36,7 +36,7 @@ jobs:
           sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Generate Moroccan Darija Narration & Sync Timings
-        working-directory: ${{ github.event.inputs.project_dir || 'projects/<slug>' }}
+        working-directory: ${{ github.event.inputs.project_dir || 'projects/sharks-older-than-trees' }}
         run: |
           RATE="+12%"
           if grep -q '"mode": "yt"' SCENE.json 2>/dev/null; then RATE="+6%"; fi
@@ -48,13 +48,13 @@ jobs:
           if [ -f scripts/sync_audio.py ]; then python3 scripts/sync_audio.py; fi
 
       - name: Install Remotion Dependencies & Browser
-        working-directory: ${{ github.event.inputs.project_dir || 'projects/<slug>' }}
+        working-directory: ${{ github.event.inputs.project_dir || 'projects/sharks-older-than-trees' }}
         run: |
           npm ci || npm install
           npx remotion browser ensure
 
       - name: Validate & Render MP4
-        working-directory: ${{ github.event.inputs.project_dir || 'projects/<slug>' }}
+        working-directory: ${{ github.event.inputs.project_dir || 'projects/sharks-older-than-trees' }}
         run: |
           npm run validate || true
           COMP_ID=$(node -e "const fs=require('fs'); const s=fs.readFileSync('src/Root.tsx','utf8'); const m=s.match(/id=["']([^"']+)["']/); console.log(m ? m[1] : 'MainShort');")
@@ -62,7 +62,7 @@ jobs:
 
       - name: Publish Direct MP4 Link to Repo (If Under 95MB)
         run: |
-          PROJECT_DIR="${{ github.event.inputs.project_dir || 'projects/<slug>' }}"
+          PROJECT_DIR="${{ github.event.inputs.project_dir || 'projects/sharks-older-than-trees' }}"
           SLUG=$(basename "$PROJECT_DIR")
           FILE_SIZE=$(stat -c%s "$PROJECT_DIR/out/video.mp4")
           if [ "$FILE_SIZE" -lt 99614720 ]; then
@@ -80,4 +80,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: final-video-mp4
-          path: ${{ github.event.inputs.project_dir || 'projects/<slug>' }}/out/video.mp4
+          path: ${{ github.event.inputs.project_dir || 'projects/sharks-older-than-trees' }}/out/video.mp4
