@@ -1,0 +1,271 @@
+{
+  "revision": 1,
+  "fps": 24,
+  "estimatedDurationSeconds": 66.0,
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 3.0,
+      "beat": "hook",
+      "narrationCue": "تخيّل أن كل كذبة تُصغّر جسدك إلى النصف! وهذا ما حدث مع ليو اليوم.",
+      "visual": "Bright apartment: Leo proudly holds the golden trophy, roommate's shelf behind him.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S02",
+      "start": 3.0,
+      "end": 6.0,
+      "beat": "hook",
+      "narrationCue": "تخيّل أن كل كذبة تُصغّر جسدك إلى النصف! وهذا ما حدث مع ليو اليوم.",
+      "visual": "Bright apartment: Leo proudly holds the golden trophy, roommate's shelf behind him.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S03",
+      "start": 6.0,
+      "end": 9.0,
+      "beat": "hook",
+      "narrationCue": "سقط كأس زميله الثمين من يده فتحطّم، فقال مسرّعًا: أنا لم ألمسه!",
+      "visual": "The trophy slips, tumbles and shatters on the floor; Leo frozen mid-grab with wide eyes.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S04",
+      "start": 9.0,
+      "end": 12.0,
+      "beat": "hook",
+      "narrationCue": "سقط كأس زميله الثمين من يده فتحطّم، فقال مسرّعًا: أنا لم ألمسه!",
+      "visual": "The trophy slips, tumbles and shatters on the floor; Leo frozen mid-grab with wide eyes.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S05",
+      "start": 12.0,
+      "end": 15.0,
+      "beat": "hook",
+      "narrationCue": "وفي اللحظة نفسها تقسّم جسده إلى نصفه، والزميل ينظر إليه مصدومًا.",
+      "visual": "First lie: Leo throws his arms up shouting not-me and pulses down to half height with a shock burst.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S06",
+      "start": 15.0,
+      "end": 18.0,
+      "beat": "escalation",
+      "narrationCue": "حاول ليو التهرّب بحجة أكبر: قطة برية دخلت البيت! فصار بحجم كوب القهوة.",
+      "visual": "Roommate looms angry while a stray cat dashes across; Leo shrinks to coffee-cup size beside the giant cup.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S07",
+      "start": 18.0,
+      "end": 21.0,
+      "beat": "escalation",
+      "narrationCue": "حاول ليو التهرّب بحجة أكبر: قطة برية دخلت البيت! فصار بحجم كوب القهوة.",
+      "visual": "Roommate looms angry while a stray cat dashes across; Leo shrinks to coffee-cup size beside the giant cup.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S08",
+      "start": 21.0,
+      "end": 24.0,
+      "beat": "escalation",
+      "narrationCue": "ثم لوّم الجار بدلًا منه، وفي نفس اللحظة صار أصغر من النملة.",
+      "visual": "Leo points at the neighbor's door blaming him and shrinks to ant size on the floor tiles.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S09",
+      "start": 24.0,
+      "end": 27.0,
+      "beat": "escalation",
+      "narrationCue": "ثم لوّم الجار بدلًا منه، وفي نفس اللحظة صار أصغر من النملة.",
+      "visual": "Leo points at the neighbor's door blaming him and shrinks to ant size on the floor tiles.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S10",
+      "start": 27.0,
+      "end": 30.0,
+      "beat": "escalation",
+      "narrationCue": "على الأرض بجانب شظايا الخزف العملاقة، بدا العالم كله جبلًا ضخمًا فوقه.",
+      "visual": "Macro floor: tiny Leo among giant ceramic shards, the whole room towering over him.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S11",
+      "start": 30.0,
+      "end": 33.0,
+      "beat": "escalation",
+      "narrationCue": "على الأرض بجانب شظايا الخزف العملاقة، بدا العالم كله جبلًا ضخمًا فوقه.",
+      "visual": "Macro floor: tiny Leo among giant ceramic shards, the whole room towering over him.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S12",
+      "start": 33.0,
+      "end": 36.0,
+      "beat": "mystery",
+      "narrationCue": "كيف تنجو في عالمٍ ضخم، حين اعتذارٌ واحد قد يجعلك تختفي تمامًا؟",
+      "visual": "Mystery beat: tiny Leo on the vast floor with a big question mark floating above him.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S13",
+      "start": 36.0,
+      "end": 39.0,
+      "beat": "explanation",
+      "narrationCue": "انظر يا صديقي، كل كذبة تحمل وزنًا خفيًا لا تراه عينك.",
+      "visual": "Explanation beat, cooler light: spotlight on tiny Leo as the hidden weight of the lie appears.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S14",
+      "start": 39.0,
+      "end": 42.0,
+      "beat": "explanation",
+      "narrationCue": "انظر يا صديقي، كل كذبة تحمل وزنًا خفيًا لا تراه عينك.",
+      "visual": "Explanation beat, cooler light: spotlight on tiny Leo as the hidden weight of the lie appears.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S15",
+      "start": 42.0,
+      "end": 45.0,
+      "beat": "explanation",
+      "narrationCue": "وكلما غطّيت خطأً صغيرًا بحجة أكبر، صرت أصغر يومًا بعد يوم أمام الحقيقة.",
+      "visual": "A balance scale tips toward the dark lump of the bigger excuse while Leo feels heavier and smaller.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S16",
+      "start": 45.0,
+      "end": 48.0,
+      "beat": "explanation",
+      "narrationCue": "وكلما غطّيت خطأً صغيرًا بحجة أكبر، صرت أصغر يومًا بعد يوم أمام الحقيقة.",
+      "visual": "A balance scale tips toward the dark lump of the bigger excuse while Leo feels heavier and smaller.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S17",
+      "start": 48.0,
+      "end": 51.0,
+      "beat": "twist",
+      "narrationCue": "عند الحذاء العملاق اعترف أخيرًا بصوتٍ عالٍ: أنا من كسرته!",
+      "visual": "Giant sneaker close-up: Leo confesses with arms raised and pops back to full height with a burst.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S18",
+      "start": 51.0,
+      "end": 54.0,
+      "beat": "twist",
+      "narrationCue": "فارتدّ جسده إلى حجمه الطبيعي في لحظة واحدة، وامتلأ قلبه بالفرح.",
+      "visual": "Full-height Leo laughing with joy, arms thrown out, the giant shoe beside him.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S19",
+      "start": 54.0,
+      "end": 57.0,
+      "beat": "twist",
+      "narrationCue": "فارتدّ جسده إلى حجمه الطبيعي في لحظة واحدة، وامتلأ قلبه بالفرح.",
+      "visual": "Full-height Leo laughing with joy, arms thrown out, the giant shoe beside him.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S20",
+      "start": 57.0,
+      "end": 60.0,
+      "beat": "twist",
+      "narrationCue": "لكنه نظر إلى الشظايا المتناثرة على الأرض، وفهم أن شيئًا ما لم يتغيّر.",
+      "visual": "Leo looks down at the shattered pieces spread across the floor, his smile fading.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S21",
+      "start": 60.0,
+      "end": 63.0,
+      "beat": "twist",
+      "narrationCue": "الحقيقة أعادت له حجمه، لكنها لم تُعد الكأس المحطّم كما كان!",
+      "visual": "Final ironic wide: full-size Leo next to the broken trophy in a helpless shrug.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    },
+    {
+      "id": "S22",
+      "start": 63.0,
+      "end": 66.0,
+      "beat": "twist",
+      "narrationCue": "الحقيقة أعادت له حجمه، لكنها لم تُعد الكأس المحطّم كما كان!",
+      "visual": "Final ironic wide: full-size Leo next to the broken trophy in a helpless shrug.",
+      "camera": {
+        "move": "smooth eased reframe",
+        "cutEverySecondsTarget": "2.5-3.5"
+      }
+    }
+  ]
+}

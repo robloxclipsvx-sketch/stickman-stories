@@ -1,0 +1,114 @@
+{
+  "duration": 66.0,
+  "fps": 24,
+  "voice": "ar-SA-HamedNeural",
+  "rate": "+10%",
+  "method": "Estimated line-level alignment proportional to whitespace word counts; no ASR/word alignment.",
+  "verified": false,
+  "phrases": [
+    {
+      "text": "تخيّل أن كل كذبة تُصغّر جسدك إلى النصف! وهذا ما حدث مع ليو اليوم.",
+      "s": 0.0,
+      "e": 5.961,
+      "beat": "hook",
+      "visual": "Bright apartment: Leo proudly holds the golden trophy, roommate's shelf behind him.",
+      "timing": "estimated line-level"
+    },
+    {
+      "text": "سقط كأس زميله الثمين من يده فتحطّم، فقال مسرّعًا: أنا لم ألمسه!",
+      "s": 5.961,
+      "e": 11.071,
+      "beat": "hook",
+      "visual": "The trophy slips, tumbles and shatters on the floor; Leo frozen mid-grab with wide eyes.",
+      "timing": "estimated line-level"
+    },
+    {
+      "text": "وفي اللحظة نفسها تقسّم جسده إلى نصفه، والزميل ينظر إليه مصدومًا.",
+      "s": 11.071,
+      "e": 15.755,
+      "beat": "hook",
+      "visual": "First lie: Leo throws his arms up shouting not-me and pulses down to half height with a shock burst.",
+      "timing": "estimated line-level"
+    },
+    {
+      "text": "حاول ليو التهرّب بحجة أكبر: قطة برية دخلت البيت! فصار بحجم كوب القهوة.",
+      "s": 15.755,
+      "e": 21.29,
+      "beat": "escalation",
+      "visual": "Roommate looms angry while a stray cat dashes across; Leo shrinks to coffee-cup size beside the giant cup.",
+      "timing": "estimated line-level"
+    },
+    {
+      "text": "ثم لوّم الجار بدلًا منه، وفي نفس اللحظة صار أصغر من النملة.",
+      "s": 21.29,
+      "e": 26.4,
+      "beat": "escalation",
+      "visual": "Leo points at the neighbor's door blaming him and shrinks to ant size on the floor tiles.",
+      "timing": "estimated line-level"
+    },
+    {
+      "text": "على الأرض بجانب شظايا الخزف العملاقة، بدا العالم كله جبلًا ضخمًا فوقه.",
+      "s": 26.4,
+      "e": 31.51,
+      "beat": "escalation",
+      "visual": "Macro floor: tiny Leo among giant ceramic shards, the whole room towering over him.",
+      "timing": "estimated line-level"
+    },
+    {
+      "text": "كيف تنجو في عالمٍ ضخم، حين اعتذارٌ واحد قد يجعلك تختفي تمامًا؟",
+      "s": 31.51,
+      "e": 36.619,
+      "beat": "mystery",
+      "visual": "Mystery beat: tiny Leo on the vast floor with a big question mark floating above him.",
+      "timing": "estimated line-level"
+    },
+    {
+      "text": "انظر يا صديقي، كل كذبة تحمل وزنًا خفيًا لا تراه عينك.",
+      "s": 36.619,
+      "e": 41.303,
+      "beat": "explanation",
+      "visual": "Explanation beat, cooler light: spotlight on tiny Leo as the hidden weight of the lie appears.",
+      "timing": "estimated line-level"
+    },
+    {
+      "text": "وكلما غطّيت خطأً صغيرًا بحجة أكبر، صرت أصغر يومًا بعد يوم أمام الحقيقة.",
+      "s": 41.303,
+      "e": 46.839,
+      "beat": "explanation",
+      "visual": "A balance scale tips toward the dark lump of the bigger excuse while Leo feels heavier and smaller.",
+      "timing": "estimated line-level"
+    },
+    {
+      "text": "عند الحذاء العملاق اعترف أخيرًا بصوتٍ عالٍ: أنا من كسرته!",
+      "s": 46.839,
+      "e": 51.097,
+      "beat": "twist",
+      "visual": "Giant sneaker close-up: Leo confesses with arms raised and pops back to full height with a burst.",
+      "timing": "estimated line-level"
+    },
+    {
+      "text": "فارتدّ جسده إلى حجمه الطبيعي في لحظة واحدة، وامتلأ قلبه بالفرح.",
+      "s": 51.097,
+      "e": 55.781,
+      "beat": "twist",
+      "visual": "Full-height Leo laughing with joy, arms thrown out, the giant shoe beside him.",
+      "timing": "estimated line-level"
+    },
+    {
+      "text": "لكنه نظر إلى الشظايا المتناثرة على الأرض، وفهم أن شيئًا ما لم يتغيّر.",
+      "s": 55.781,
+      "e": 61.316,
+      "beat": "twist",
+      "visual": "Leo looks down at the shattered pieces spread across the floor, his smile fading.",
+      "timing": "estimated line-level"
+    },
+    {
+      "text": "الحقيقة أعادت له حجمه، لكنها لم تُعد الكأس المحطّم كما كان!",
+      "s": 61.316,
+      "e": 66.0,
+      "beat": "twist",
+      "visual": "Final ironic wide: full-size Leo next to the broken trophy in a helpless shrug.",
+      "timing": "estimated line-level"
+    }
+  ]
+}

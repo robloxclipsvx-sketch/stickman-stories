@@ -1,0 +1,75 @@
+{
+  "title": "ماذا لو كان كل كذبة تُصغّر حجمك؟ (Every Lie Shrinks You)",
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "mode": "tt",
+  "estimatedDurationSeconds": 66,
+  "narration": "film-audio.mp3",
+  "script": "script_arabic.txt",
+  "style": "Bold crisp-outlined 2D bean-shaped stickmen with dark-plum ink acting out every beat in real time (big eye/mouth expressions, exaggerated poses, dramatic scale transitions) inside a stylized 3D toon apartment world: hand-painted city backdrops through the window, thin near-black ink on geometry, warm key light with blue/violet shadows, camera cuts every 2.5-3.5s, all active characters centred in the 9:16 safe zone.",
+  "captions": {
+    "component": "src/components/CaptionsOverlay.tsx",
+    "source": "SUBTITLES.json (edge-tts WordBoundary timestamps)",
+    "position": "bottom 22%, transparent, no box, no card",
+    "typography": "Cairo 900 / Tajawal ExtraBold, RTL, -webkit-text-stroke 6px #000000, paint-order stroke fill, hard black drop shadow",
+    "highlight": "2-4 words visible; active word #FFD700 with 1.08x pop and yellow accent sparks; inactive #FFFFFF"
+  },
+  "characters": [
+    {
+      "id": "leo",
+      "role": "ليو - the liar whose body shrinks with every excuse",
+      "medium": "2D SVG stickman",
+      "costume": "coral-red shirt, cream trim, dark plum trousers and shoes",
+      "expressionArc": ["proud", "shocked", "panicked", "terrified", "determined confession", "joyful", "sheepish shrug"],
+      "scaleArc": ["1.0", "0.5 half height", "0.22 coffee-cup size", "0.12 ant size", "1.14 overshoot", "1.0 restored"]
+    },
+    {
+      "id": "roommate",
+      "role": "the roommate whose trophy breaks",
+      "medium": "2D SVG stickman",
+      "costume": "blue sweater, navy trousers",
+      "expressionArc": ["friendly", "furious pointing", "arms-akimbo looming"]
+    },
+    {
+      "id": "cat",
+      "role": "the stray cat Leo blames (the lie's prop)",
+      "medium": "2D SVG creature, same plum ink",
+      "design": "slate rounded body, dot eyes, running pose, minimal stripes"
+    }
+  ],
+  "environments": [
+    {"id": "apartment-day", "description": "Warm sunlit living room: cream tile floor with big tiles, window onto a painted city, shelf with books, coral sofa, floor lamp, neighbor's wooden door."},
+    {"id": "giant-floor", "description": "Macro floor view: tiles and ceramic shards tower like cliffs over ant-size Leo."},
+    {"id": "mystery-dusk", "description": "Cool violet dusk light pooling on the vast floor while a question mark hangs over tiny Leo."},
+    {"id": "night-explain", "description": "Night-blue palette, spotlight on tiny Leo, a balance scale tipping under the weight of a bigger excuse."},
+    {"id": "golden-shoe", "description": "Golden dramatic light on the giant sneaker where Leo confesses and pops back to full height."}
+  ],
+  "assets": {
+    "backgrounds": ["public/bg/city-day.jpg", "public/bg/city-dusk.jpg"],
+    "models": ["public/models/lamp.glb"],
+    "procedural": [
+      "falling gold trophy with parabolic tumble",
+      "scattered ceramic shards that never reassemble",
+      "giant coffee cup and saucer with torus handle",
+      "giant sneaker (sole, upper, toe, collar, laces)",
+      "tipping balance scale with dark lump of the lie",
+      "sofa, shelf with books, window frame, neighbor door",
+      "shrink/regrow burst sprites, dust, sparkles, question mark",
+      "stray cat SVG rig"
+    ]
+  },
+  "audio": {
+    "voice": "ar-SA-HamedNeural",
+    "rate": "+10%",
+    "generation": "GitHub Actions via edge-tts (scripts/generate_narration.py captures WordBoundary -> SUBTITLES.json, clamps /tt to 60-70s with atempo); final length measured with ffprobe/ffmpeg by scripts/sync_audio.py",
+    "music": "deterministic stdlib playful-mystery bed (audio/music.py)",
+    "sfx": "crash, three shrink whooshes, regrow pop and end sparkle cues derived from ALIGNMENT.json (audio/sfx_gen.py), mixed by audio/mix.py to public/film-audio.mp3"
+  },
+  "qa": {
+    "timelineAuthority": "TIMELINE.json",
+    "alignment": "estimated line-level, unverified; regenerated from actual CI narration duration",
+    "subtitles": "edge-tts WordBoundary exact in CI; estimated placeholder locally",
+    "mustInspect": "trophy smash, three shrink pulses, cat dash, ant-size shard field, balance tip, confession pop, final shrug next to broken trophy, caption highlight and RTL flow"
+  }
+}
