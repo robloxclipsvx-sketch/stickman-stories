@@ -2,7 +2,7 @@
 
 | Asset | Use | Source / implementation |
 |---|---|---|
-| Emu panorama | Distant Australian outback sky/ridge | Reused `public/bg/emu.jpg` |
+| Outback panorama | Distant Western Australian wheat fields, sky and ridge | Generated for this short; `public/bg/outback-panorama.jpg` |
 | Australian farmhouse | Far/medium farm landmark | Reused `public/models/farmhouse_au.glb` |
 | Truck | Soldier transport and failed chase | Reused `public/models/truck.glb` |
 | Hay bales | Wheat-field dressing | Reused `public/models/haybale.glb` |

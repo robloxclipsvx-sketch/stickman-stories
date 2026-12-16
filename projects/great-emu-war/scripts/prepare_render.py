@@ -38,14 +38,14 @@ def run(args: list[str]) -> str:
 
 
 def main() -> None:
-    lines = [line.strip() for line in (ROOT / "narration.txt").read_text(encoding="utf-8").splitlines() if line.strip()]
+    lines = [line.strip() for line in (ROOT / "script_darija.txt").read_text(encoding="utf-8").splitlines() if line.strip()]
     if len(lines) != len(BEATS):
         raise SystemExit(f"Expected {len(BEATS)} narration lines, got {len(lines)}")
-    narration = " ".join(lines)
+    narration = " ".join(lines).replace("…", "،").replace("...", "،")
     raw = ROOT / "public" / "narration-source.mp3"
     final = ROOT / "public" / "narration.mp3"
     subprocess.run([
-        sys.executable, "-m", "edge_tts", "--voice", VOICE, "--rate", RATE,
+        "edge-tts", "--voice", VOICE, "--rate=+12%",
         "--text", narration, "--write-media", str(raw),
     ], cwd=ROOT, check=True)
     subprocess.run([

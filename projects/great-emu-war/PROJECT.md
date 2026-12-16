@@ -6,15 +6,15 @@
 - **Voice:** `ar-MA-JamalNeural`, `+12%` rate (exact user selection).
 - **Visual route:** code + included library assets only; no paid services. 2D stickman cast over an inked, 3D toon outback.
 - **Timeline authority:** `TIMELINE.json`; estimated line timing in `ALIGNMENT.json`, deliberately marked unverified.
-- **Render:** root GitHub Actions workflow installs dependencies, runs the voice/timing/audio generator, then Remotion with `--gl=angle`; artifact is `final-short-mp4`.
+- **Render:** root GitHub Actions workflow installs dependencies, generates the voice/timing/audio, runs `sync_audio.py`, then Remotion with `--gl=angle`; uploads `final-short-mp4` and commits `renders/great-emu-war.mp4` to `main` with `[skip ci]`.
 
 ## Files
 
-- `SCRIPT.md`, `narration.txt`: approved narration and source notes.
+- `SCRIPT.md`, `script_darija.txt`: approved narration and source notes.
 - `STYLE.md`, `CAST_SHEET.md`, `ASSET_LIST.md`: visual and asset decisions.
 - `SCENE.json`, `SHOT_PLAN.json`, `ALIGNMENT.json`, `TIMELINE.json`: scene and timing records.
 - `src/`: editable Remotion scene, shared rig and toon components.
-- `scripts/prepare_render.py`: CI-only Edge TTS generation, silence trim, duration measurement and estimated line timing compilation.
+- `scripts/prepare_render.py`, `scripts/sync_audio.py`: CI-only Edge TTS generation, silence trim, measured duration and provisional line timing compilation/synchronization.
 - `audio/`: zero-cost procedural score, ambience and mix helpers.
 
 ## Known review limitation

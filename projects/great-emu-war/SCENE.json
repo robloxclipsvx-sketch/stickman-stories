@@ -5,6 +5,7 @@
   "fps": 30,
   "estimatedDurationSeconds": 58,
   "narration": "film-audio.mp3",
+  "script": "script_darija.txt",
   "style": "Flat 2D bean-shaped stick figures with dark-plum ink, dot eyes, thin limbs, ink-dot hands, composited over saturated, hand-painted 3D toon outback scenery. Warm sunlight, cool violet-blue shade, soft atmospheric depth, grounded cast shadows.",
   "characters": [
     {"id":"soldier","role":"Australian artillery soldier","medium":"2D SVG stickman","costume":"muted khaki uniform, low-seated slouch hat, brown boots","expressionArc":["confident","surprised","confused","resigned"]},
@@ -15,7 +16,7 @@
     {"id":"campion-wheatbelt","description":"1932 Western Australian wheat farm: ochre earth, wheat, timber-and-wire fence, water trough, distant farmhouse, windmill and gum trees. Use the included emu panorama for distant outback sky and ridge."}
   ],
   "assets": {
-    "backgrounds":["public/bg/emu.jpg"],
+    "backgrounds":["public/bg/outback-panorama.jpg"],
     "models":["public/models/farmhouse_au.glb","public/models/truck.glb","public/models/haybale.glb","public/models/gumtree.glb","public/models/windmill.glb"],
     "procedural":["wheat field instancing","Lewis gun props","fence and trough","dust and impact sprites"]
   },

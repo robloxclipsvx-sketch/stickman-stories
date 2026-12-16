@@ -1,9 +1,9 @@
 {
-  "revision": 1,
+  "revision": 3,
   "fps": 30,
   "durationInFrames": 1740,
   "estimatedAudioDurationSeconds": 58.0,
-  "timingStatus": "Provisional estimated line-level; CI regenerates against actual Edge TTS audio.",
+  "timingStatus": "Provisional line-level alignment; audio duration measured via ffprobe.",
   "shots": [
     {
       "id": "S01",

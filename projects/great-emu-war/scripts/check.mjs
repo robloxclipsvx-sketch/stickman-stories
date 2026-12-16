@@ -5,7 +5,7 @@ import {validateProject} from './validate.mjs';
 const root = process.cwd();
 const errors = validateProject(root);
 const expectedAssets = [
-  'public/bg/emu.jpg',
+  'public/bg/outback-panorama.jpg',
   'public/models/farmhouse_au.glb', 'public/models/truck.glb',
   'public/models/haybale.glb', 'public/models/gumtree.glb', 'public/models/windmill.glb',
 ];

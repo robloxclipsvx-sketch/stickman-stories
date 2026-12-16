@@ -36,10 +36,10 @@ export function validateProject(root = process.cwd()) {
   need(planShots.length === (timeline.shots ?? []).length, 'Shot plan and compiled timeline shot counts differ.');
   const files = [
     ...(scene.assets?.backgrounds ?? []), ...(scene.assets?.models ?? []),
-    'narration.txt', 'SCRIPT.md', 'STYLE.md', 'CAST_SHEET.md',
+    'script_darija.txt', 'SCRIPT.md', 'STYLE.md', 'CAST_SHEET.md',
   ];
   for (const file of files) need(fs.existsSync(path.join(root, file)), `Missing project asset/file: ${file}`);
-  for (const src of ['src/Root.tsx', 'src/index.ts', 'src/scenes/GreatEmuWar.tsx', 'src/shared/Person.tsx', 'src/shared/Critters.tsx', 'scripts/prepare_render.py']) {
+  for (const src of ['src/Root.tsx', 'src/index.ts', 'src/scenes/GreatEmuWar.tsx', 'src/shared/Person.tsx', 'src/shared/Critters.tsx', 'scripts/prepare_render.py', 'scripts/sync_audio.py']) {
     need(fs.existsSync(path.join(root, src)), `Missing implementation file: ${src}`);
   }
   return errors;
