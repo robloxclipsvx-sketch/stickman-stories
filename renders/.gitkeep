@@ -1,1 +1,0 @@
-The cloud render workflow publishes renders/<short-slug>.mp4 here after a successful GitHub Actions render.

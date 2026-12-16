@@ -1,19 +1,21 @@
 # Stickman Stories
 
-Autonomous, zero-paid-API production of vertical 3D stickman shorts with Arena AI and GitHub Actions.
+Autonomous, zero-paid-API production of 3D stickman videos with Arena AI and GitHub Actions — vertical shorts (`/tt`) and long-form YouTube documentaries (`/yt`), narrated in clean Moroccan Darija.
 
-## Current short: Great Emu War
+## Repository layout
 
-- Project: [`projects/great-emu-war/`](projects/great-emu-war/)
-- Spoken Darija: [`script_darija.txt`](projects/great-emu-war/script_darija.txt)
-- Cloud output (published after a successful render): [`renders/great-emu-war.mp4`](https://github.com/robloxclipsvx-sketch/stickman-stories/blob/main/renders/great-emu-war.mp4)
+- [`3d-stickman/`](3d-stickman/) — the 3D stickman studio toolkit: rigging/lighting/toon-shader references, Remotion scene templates, audio synthesis scripts, and validation tests.
+- [`.github/workflows/auto-merge.yml`](.github/workflows/auto-merge.yml) — auto-merges Pull Requests opened from `arena/*` branches.
+- [`.github/workflows/render.yml`](.github/workflows/render.yml) — cloud render pipeline: generates the Darija narration with free `edge-tts` (`ar-MA-JamalNeural`), synchronizes timings, and renders the MP4 with Remotion on GitHub Actions.
+- [`ARENA_WORKFLOW.md`](ARENA_WORKFLOW.md) — the full autonomous build contract: command modes (`/tt` vs `/yt`), zero-cost tool overrides, the `projects/<slug>/` build pipeline, and the exact workflow YAML.
+- [`SETUP_STEPS.md`](SETUP_STEPS.md) — one-time repository setup (GitHub settings, auto-merge, workflow permissions) and daily usage.
 
-## Hands-free pipeline
+## Getting started
 
-1. Use [`MASTER_PROMPT.md`](MASTER_PROMPT.md) in Arena Agent Mode to start a short.
-2. Arena creates a Remotion project under `projects/<short-slug>/`, reuses included assets, builds the 3D toon scenes, and runs validation and bundle checks without rendering an MP4 in the sandbox.
-3. A PR from the current `arena/` branch is auto-squash-merged by [`.github/workflows/auto-merge.yml`](.github/workflows/auto-merge.yml) once that workflow is installed on `main` and repository settings permit it.
-4. [`.github/workflows/render.yml`](.github/workflows/render.yml) uses free `edge-tts` (`ar-MA-JamalNeural`, `+12%`) on GitHub Actions, trims silence, synchronizes estimated line timings, ensures the Remotion browser, and renders at 1080×1920, 30 fps with `--gl=angle`.
-5. Actions uploads `final-short-mp4` and commits the finished file to `renders/<short-slug>.mp4` with `[skip ci]`.
+1. Follow [`SETUP_STEPS.md`](SETUP_STEPS.md) once to enable auto-merge and read/write workflow permissions.
+2. Open an Arena AI Agent Mode session connected to this repository.
+3. Read [`ARENA_WORKFLOW.md`](ARENA_WORKFLOW.md) for the full workflow, then run:
+   - `/tt [topic]` — 60–80 s vertical short, 1080×1920 @ 30 fps
+   - `/yt [topic]` — 10–12 min horizontal documentary, 1920×1080 @ 30 fps
 
-See [`ARENA_WORKFLOW.md`](ARENA_WORKFLOW.md) for the full contract and [`SETUP_STEPS.md`](SETUP_STEPS.md) for the GitHub settings and download steps. The direct video link is valid after the cloud render job succeeds and commits the MP4.
+Finished videos land in [`renders/`](renders/) (shorts under 95 MB) or as the `final-video-mp4` artifact on the repository's Actions tab (larger videos).
