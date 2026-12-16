@@ -46,12 +46,26 @@ jobs:
       - name: Generate Arabic Narration (HamedNeural) & Sync Timings
         working-directory: ${{ github.event.inputs.project_dir || 'projects/lies-shrink-you' }}
         run: |
+          set -o pipefail
           RATE="+10%"
           if grep -q '"mode": "yt"' SCENE.json 2>/dev/null; then RATE="+6%"; fi
-          if [ -f script_arabic.txt ] && [ -f scripts/generate_narration.py ]; then
-            python3 scripts/generate_narration.py --rate "$RATE"
+          narrate() {
+            if [ -f script_arabic.txt ] && [ -f scripts/generate_narration.py ]; then
+              python3 scripts/generate_narration.py --rate "$RATE"
+            fi
+            if [ -f scripts/sync_audio.py ]; then python3 scripts/sync_audio.py; fi
+          }
+          if ! narrate 2>&1 | tee narr.log; then
+            {
+              echo "### Narration failure - last 40 log lines"
+              echo '~~~'
+              tail -n 40 narr.log
+              echo '~~~'
+            } >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+            echo "Narration step failed; last log lines follow as annotations:"
+            tail -n 6 narr.log | sed 's/^/::error:: /'
+            exit 1
           fi
-          if [ -f scripts/sync_audio.py ]; then python3 scripts/sync_audio.py; fi
 
       - name: Install Remotion Dependencies
         working-directory: ${{ github.event.inputs.project_dir || 'projects/lies-shrink-you' }}

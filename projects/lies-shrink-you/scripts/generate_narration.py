@@ -51,17 +51,19 @@ def measure(path: Path, contract) -> float:
 async def synth(text: str, voice: str, rate: str, media: Path) -> list[dict]:
     import edge_tts
     words: list[dict] = []
-    communicate = edge_tts.Communicate(text, voice=voice, rate=rate)
+    # edge-tts >=7 defaults boundary="SentenceBoundary" - word timings need WordBoundary explicitly
+    communicate = edge_tts.Communicate(text, voice=voice, rate=rate, boundary="WordBoundary")
     with media.open("wb") as fh:
         async for chunk in communicate.stream():
             if chunk["type"] == "audio":
                 fh.write(chunk["data"])
             elif chunk["type"] == "WordBoundary":
-                start = chunk["offset"] / 1e7
-                end = (chunk["offset"] + chunk["duration"]) / 1e7
+                # offsets are 100-nanosecond ticks (int or float after compensation)
+                start = float(chunk["offset"]) / 1e7
+                end = float(chunk["offset"] + chunk["duration"]) / 1e7
                 words.append({"w": chunk["text"], "s": round(start, 3), "e": round(end, 3)})
     if not words:
-        raise SystemExit("edge-tts returned no WordBoundary events")
+        raise SystemExit("edge-tts returned no WordBoundary events (check boundary= parameter)")
     return words
 
 
